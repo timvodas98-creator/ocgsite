@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ПЭЛ-АВТО — автозапчасти для иномарок в Нижнем Ломове</title>
+  <meta name="description" content="Магазин автозапчастей ПЭЛ-АВТО, г. Нижний Ломов. Запчасти для иномарок в наличии и на заказ, доставка 1–2 дня, подбор по VIN.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Навигационное меню -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="ПЭЛ-АВТО, на главную">
+        <svg class="logo__icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-wrench"/></svg>
+        <span>ПЭЛ<b>-АВТО</b></span>
+      </a>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="menu" aria-label="Основное меню">
+        <a href="#top">Главная</a>
+        <a href="#about">О магазине</a>
+        <a href="#gallery">Фото</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Первый экран -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <p class="hero__tag">Нижний Ломов · ул. Сергеева, 84</p>
+        <h1>Автозапчасти <span>для иномарок</span></h1>
+        <p class="hero__lead">В наличии и на заказ. Подберём деталь по VIN, привезём за 1–2 дня.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#contacts">Оставить заявку на подбор</a>
+          <a class="btn btn--ghost" href="tel:+79917946877">8 (991) 794-68-77</a>
+        </div>
+        <span class="hero__badge">Доставка<br>1–2 дня</span>
+      </div>
+    </section>
+
+    <!-- О магазине -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="about__text">
+          <h2>О магазине</h2>
+          <p>«ПЭЛ-АВТО» — магазин автозапчастей в Нижнем Ломове. Мы подбираем новые запчасти для легковых иномарок: по VIN-коду, марке и году выпуска, чтобы деталь подошла с первого раза.</p>
+          <p>Заказанные детали привозим за 1–2 дня, а если нужен более доступный вариант, подберём б/у запчасти. В наличии всегда есть расходники: фильтры, колодки, масла, шаровые опоры, рулевые наконечники и амортизаторы.</p>
+          <p>Мы работаем и с частными владельцами автомобилей, и с автосервисами. Для нас главное — скорость и правильность подбора, поэтому каждую заявку мы проверяем вручную и только потом связываемся с вами.</p>
+        </div>
+        <figure class="about__photo">
+          <img src="img/facade.jpg" alt="Магазин автозапчастей ПЭЛ-АВТО, фасад" width="1600" height="1200">
+          <figcaption>Наш магазин на ул. Сергеева, 84</figcaption>
+        </figure>
+      </div>
+
+      <div class="container features">
+        <article class="feature">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-search"/></svg>
+          <h3>Подбор по VIN</h3>
+          <p>Проверяем совместимость детали с вашим автомобилем.</p>
+        </article>
+        <article class="feature">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-truck"/></svg>
+          <h3>Доставка 1–2 дня</h3>
+          <p>Привозим заказанные запчасти в короткие сроки.</p>
+        </article>
+        <article class="feature">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-wrench"/></svg>
+          <h3>Новые и б/у</h3>
+          <p>Новые детали, а при необходимости — подбор б/у.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Галерея -->
+    <section class="section section--alt" id="gallery">
+      <div class="container">
+        <h2>Наши запчасти и магазин</h2>
+        <div class="gallery">
+          <figure><img src="img/banner.jpg" alt="Рекламный баннер: автозапчасти для иномарок в наличии и на заказ" loading="lazy" width="1280" height="788"><figcaption>Запчасти в наличии и на заказ</figcaption></figure>
+          <figure><img src="img/sign.jpg" alt="Вывеска магазина ПЭЛ-АВТО" loading="lazy" width="1408" height="938"><figcaption>Вывеска магазина</figcaption></figure>
+          <figure><img src="img/windows.jpg" alt="Витрина и вход в магазин" loading="lazy" width="1318" height="879"><figcaption>Вход и витрины</figcaption></figure>
+          <figure><img src="img/stock.jpg" alt="Фильтры, колодки, масла, шаровые, рулевые наконечники, амортизаторы" loading="lazy" width="845" height="563"><figcaption>Фильтры, масла, подвеска</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты и форма -->
+    <section class="section" id="contacts">
+      <div class="container contacts">
+        <div class="contacts__info">
+          <h2>Контакты</h2>
+          <ul class="info-list">
+            <li><b>Адрес</b>г. Нижний Ломов, ул. Сергеева, д. 84</li>
+            <li><b>Телефон</b><a href="tel:+79917946877">8 (991) 794-68-77</a></li>
+            <li><b>E-mail</b><a href="mailto:pel-avto@example.ru">pel-avto@example.ru</a></li>
+            <li><b>Режим работы</b>Пн–Пт 9:00–18:00, Сб 9:00–15:00</li>
+          </ul>
+          <p class="note">Чтобы мы подобрали деталь быстро, в сообщении укажите марку, год выпуска, VIN и нужные запчасти.</p>
+        </div>
+
+        <form class="form" id="request-form" novalidate>
+          <h3>Заявка на подбор</h3>
+          <div class="field">
+            <label for="name">Имя</label>
+            <input type="text" id="name" name="name" autocomplete="name" placeholder="Как к вам обращаться" required>
+            <span class="error" id="name-error" role="alert"></span>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="name@example.ru" required>
+            <span class="error" id="email-error" role="alert"></span>
+          </div>
+          <div class="field">
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" rows="5" placeholder="Марка, год, VIN, список нужных деталей" required></textarea>
+            <span class="error" id="message-error" role="alert"></span>
+          </div>
+          <button class="btn" type="submit">Отправить заявку</button>
+          <p class="form__status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Футер -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 ПЭЛ-АВТО. Все права защищены.</p>
+      <p class="footer__contacts">
+        <a href="tel:+79917946877">8 (991) 794-68-77</a>
+        <a href="mailto:pel-avto@example.ru">pel-avto@example.ru</a>
+      </p>
+      <div class="social">
+        <a href="https://vk.com/" target="_blank" rel="noopener" aria-label="ВКонтакте">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-vk"/></svg>
+        </a>
+        <a href="https://t.me/" target="_blank" rel="noopener" aria-label="Telegram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tg"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SVG-иконки (адаптивная векторная графика) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-wrench" viewBox="0 0 64 64"><path fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M44 8a14 14 0 0 0-13 19L9 49a6 6 0 0 0 8 8l22-22a14 14 0 0 0 19-13l-9 9-8-2-2-8 9-9a14 14 0 0 0-4-4z"/></symbol>
+      <symbol id="i-search" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="27" cy="27" r="16"/><path d="M39 39l16 16"/><path d="M20 27h14M27 20v14"/></g></symbol>
+      <symbol id="i-truck" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14h32v28H6zM38 24h12l8 10v8H38z"/><circle cx="18" cy="48" r="6"/><circle cx="48" cy="48" r="6"/></g></symbol>
+      <symbol id="i-vk" viewBox="0 0 24 24"><path fill="currentColor" d="M12.8 17.5C6.9 17.5 3.5 13.5 3.4 6.8h3c.1 4.9 2.3 7 4 7.4V6.8h2.8V11c1.7-.2 3.5-2.1 4.1-4.2h2.8c-.5 2.6-2.4 4.5-3.8 5.3 1.4.6 3.6 2.3 4.4 5.4h-3.1c-.7-2.1-2.3-3.7-4.4-3.9v3.9h-.4z"/></symbol>
+      <symbol id="i-tg" viewBox="0 0 24 24"><path fill="currentColor" d="M21.5 4.4 2.9 11.6c-1.3.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.1.8.7.8.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.8c.3-1.2-.5-1.8-1.4-1.4zM8.5 13.9l9.6-6c.5-.3.9-.1.5.2l-8 7.2-.3 3.4-1.8-4.8z"/></symbol>
+    </defs>
+  </svg>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
